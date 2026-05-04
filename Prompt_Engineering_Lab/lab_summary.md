@@ -1,0 +1,7 @@
+# Lab Summary
+
+## Prompt Engineering Lab 2 — Findings and Reflections
+
+This lab explored how prompt quality directly affects the consistency and reliability of LLM outputs. Using the Cohere `command-r-08-2024` model, I tested three tasks — sentiment analysis, product description generation, and data extraction — across multiple prompt versions and run counts.
+
+In this lab, I learned how the way you write a prompt affects how consistent and reliable the AI's answers are. I tested three tasks — deciding if a customer message is positive or negative, writing product descriptions, and pulling out key information from customer feedback — by running each prompt many times and comparing the results. At first, with simple prompts, the AI gave different answers each time, using different words and formats even for the same question. I then improved the prompts by giving clearer instructions, specifying the exact format I wanted, and showing the AI examples of good answers. Each improvement made the results more consistent and predictable. The biggest lesson was that a good prompt is like a clear set of instructions — the more specific you are about what you want, the better and more reliable the answer will be.
